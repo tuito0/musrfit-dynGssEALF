@@ -52,6 +52,8 @@ Please keep the following points in mind when using this function:
 - **Parameter Correlation in Fitting:** When employing this function for parameter fitting, be aware that strong correlations exist among the parameters. It is strongly recommended to reduce the number of free parameters by applying appropriate physical constraints.
 - **Disclaimer on Unconstrained Fitting:** Unconstrained fitting with all parameters left free provides no guarantee of yielding physically meaningful results. Users are responsible for evaluating and interpreting fit results within a physically sound framework.
 - **Application to Ion Diffusion:** When applying this function to the analysis of ion diffusion, please exercise caution. As emphasized in Section *V. DISCUSSION AND SUMMARY* of [arXiv:2505.09147](https://doi.org/10.48550/arXiv.2505.09147), there are numerous essential physical factors that are not captured by this simplified model, requiring careful and critical interpretation of any analytical results.
+- **Developer’s view on using the conventional dynamical Kubo–Toyabe function as a crude substitute:**
+As the sole developer of dynGssEALF, TUI do not endorse physical conclusions drawn by crudely approximating this function with the conventional dynamical Kubo–Toyabe function outside the static and dynamic limits in which that approximation is justified.
 
 ## CITATION
 
